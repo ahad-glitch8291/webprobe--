@@ -1,0 +1,573 @@
+{
+  "target": "http://webscantest.com",
+  "timestamp": "2026-06-13T07:00:04.551278",
+  "pages": [
+    {
+      "url": "http://webscantest.com",
+      "status": 403,
+      "forms": [],
+      "params": {},
+      "links": []
+    }
+  ],
+  "findings": [
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/.env",
+      "parameter": "/.env",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/.env.backup",
+      "parameter": "/.env.backup",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/.env.local",
+      "parameter": "/.env.local",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/.env.production",
+      "parameter": "/.env.production",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/config.php",
+      "parameter": "/config.php",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/config.yml",
+      "parameter": "/config.yml",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/config.yaml",
+      "parameter": "/config.yaml",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/configuration.php",
+      "parameter": "/configuration.php",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/settings.php",
+      "parameter": "/settings.php",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/database.yml",
+      "parameter": "/database.yml",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/db_config.php",
+      "parameter": "/db_config.php",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/.git/config",
+      "parameter": "/.git/config",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/.git/HEAD",
+      "parameter": "/.git/HEAD",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/.gitignore",
+      "parameter": "/.gitignore",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/.svn/entries",
+      "parameter": "/.svn/entries",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/.hg/hgrc",
+      "parameter": "/.hg/hgrc",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/backup.zip",
+      "parameter": "/backup.zip",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/backup.tar.gz",
+      "parameter": "/backup.tar.gz",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/backup.sql",
+      "parameter": "/backup.sql",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/db_backup.sql",
+      "parameter": "/db_backup.sql",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/website.zip",
+      "parameter": "/website.zip",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/dump.sql",
+      "parameter": "/dump.sql",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/backup/",
+      "parameter": "/backup/",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/admin/",
+      "parameter": "/admin/",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/admin/login",
+      "parameter": "/admin/login",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/administrator/",
+      "parameter": "/administrator/",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/phpmyadmin/",
+      "parameter": "/phpmyadmin/",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/adminer.php",
+      "parameter": "/adminer.php",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/dbadmin/",
+      "parameter": "/dbadmin/",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/mysql/",
+      "parameter": "/mysql/",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/pma/",
+      "parameter": "/pma/",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/phpinfo.php",
+      "parameter": "/phpinfo.php",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/info.php",
+      "parameter": "/info.php",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/test.php",
+      "parameter": "/test.php",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/debug.php",
+      "parameter": "/debug.php",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/status.php",
+      "parameter": "/status.php",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/wp-config.php",
+      "parameter": "/wp-config.php",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/wp-config.php.bak",
+      "parameter": "/wp-config.php.bak",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/wp-login.php",
+      "parameter": "/wp-login.php",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/wp-admin/",
+      "parameter": "/wp-admin/",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/xmlrpc.php",
+      "parameter": "/xmlrpc.php",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/error.log",
+      "parameter": "/error.log",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/access.log",
+      "parameter": "/access.log",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/debug.log",
+      "parameter": "/debug.log",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/app.log",
+      "parameter": "/app.log",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/logs/",
+      "parameter": "/logs/",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/robots.txt",
+      "parameter": "/robots.txt",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/.htpasswd",
+      "parameter": "/.htpasswd",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/.htaccess",
+      "parameter": "/.htaccess",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/web.config",
+      "parameter": "/web.config",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/crossdomain.xml",
+      "parameter": "/crossdomain.xml",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/sitemap.xml",
+      "parameter": "/sitemap.xml",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/.DS_Store",
+      "parameter": "/.DS_Store",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/thumbs.db",
+      "parameter": "/thumbs.db",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/api/",
+      "parameter": "/api/",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/swagger.json",
+      "parameter": "/swagger.json",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/swagger-ui.html",
+      "parameter": "/swagger-ui.html",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/api-docs/",
+      "parameter": "/api-docs/",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/v1/",
+      "parameter": "/v1/",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/v2/",
+      "parameter": "/v2/",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/server-status",
+      "parameter": "/server-status",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    },
+    {
+      "type": "Restricted Resource Detected",
+      "severity": "INFO",
+      "url": "http://webscantest.com/server-info",
+      "parameter": "/server-info",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 403 Forbidden \u2014 resource exists",
+      "method": "GET"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "target": "http://httpbin.org",
+  "timestamp": "2026-06-13T07:05:43.798246",
+  "pages": [
+    {
+      "url": "http://httpbin.org",
+      "status": 200,
+      "forms": [],
+      "params": {},
+      "links": [
+        "mailto:me@kennethreitz.org",
+        "http://httpbin.org/forms/post"
+      ]
+    },
+    {
+      "url": "http://httpbin.org/forms/post",
+      "status": 200,
+      "forms": [
+        {
+          "action": "http://httpbin.org/post",
+          "method": "post",
+          "inputs": [
+            {
+              "name": "custname",
+              "type": "text",
+              "value": ""
+            },
+            {
+              "name": "custtel",
+              "type": "tel",
+              "value": ""
+            },
+            {
+              "name": "custemail",
+              "type": "email",
+              "value": ""
+            },
+            {
+              "name": "size",
+              "type": "radio",
+              "value": "small"
+            },
+            {
+              "name": "size",
+              "type": "radio",
+              "value": "medium"
+            },
+            {
+              "name": "size",
+              "type": "radio",
+              "value": "large"
+            },
+            {
+              "name": "topping",
+              "type": "checkbox",
+              "value": "bacon"
+            },
+            {
+              "name": "topping",
+              "type": "checkbox",
+              "value": "cheese"
+            },
+            {
+              "name": "topping",
+              "type": "checkbox",
+              "value": "onion"
+            },
+            {
+              "name": "topping",
+              "type": "checkbox",
+              "value": "mushroom"
+            },
+            {
+              "name": "delivery",
+              "type": "time",
+              "value": ""
+            },
+            {
+              "name": "comments",
+              "type": "text",
+              "value": ""
+            }
+          ]
+        }
+      ],
+      "params": {},
+      "links": []
+    }
+  ],
+  "findings": [
+    {
+      "type": "Cross-Site Scripting (XSS)",
+      "severity": "HIGH",
+      "url": "http://httpbin.org/post",
+      "parameter": "['custname', 'custemail', 'comments']",
+      "payload": "<script>alert('XSS')</script>",
+      "evidence": "Payload reflected unencoded in response",
+      "method": "POST"
+    },
+    {
+      "type": "Sensitive File Exposure",
+      "severity": "MEDIUM",
+      "url": "http://httpbin.org/robots.txt",
+      "parameter": "/robots.txt",
+      "payload": "Direct GET request",
+      "evidence": "HTTP 200 \u2014 30 bytes",
+      "method": "GET"
+    }
+  ]
+}
